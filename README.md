@@ -15,11 +15,11 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#12897](https://github.com/freqtrade/freqtrade/issues/12897#issuecomment-4007866002) in [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade)
-2. 🗣 Commented on [#28062](https://github.com/ccxt/ccxt/issues/28062#issuecomment-4007168875) in [ccxt/ccxt](https://github.com/ccxt/ccxt)
-3. 🗣 Commented on [#12897](https://github.com/freqtrade/freqtrade/issues/12897#issuecomment-4005939779) in [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade)
-4. 🗣 Commented on [#12897](https://github.com/freqtrade/freqtrade/issues/12897#issuecomment-4005100656) in [freqtrade/freqtrade](https://github.com/freqtrade/freqtrade)
-5. ❗ Opened issue [#28062](https://github.com/ccxt/ccxt/issues/28062) in [ccxt/ccxt](https://github.com/ccxt/ccxt)
+1. ❌ Closed PR [#2](https://github.com/flatdelta/funding-arb/pull/2) in [flatdelta/funding-arb](https://github.com/flatdelta/funding-arb)
+2. 💪 Opened PR [#2](https://github.com/flatdelta/funding-arb/pull/2) in [flatdelta/funding-arb](https://github.com/flatdelta/funding-arb)
+3. 💪 Opened PR [#65](https://github.com/Celebit-Labs/awesome-hyperliquid/pull/65) in [Celebit-Labs/awesome-hyperliquid](https://github.com/Celebit-Labs/awesome-hyperliquid)
+4. 💪 Opened PR [#31595](https://github.com/ccxt/ccxt/pull/31595) in [ccxt/ccxt](https://github.com/ccxt/ccxt)
+5. 💪 Opened PR [#338](https://github.com/wangzhe3224/awesome-systematic-trading/pull/338) in [wangzhe3224/awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading)
 <!--END_SECTION:activity-->
 
 ## 🏆 GitHub Trophies

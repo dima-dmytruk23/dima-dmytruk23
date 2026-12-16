@@ -15,11 +15,11 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. ❌ Closed PR [#2](https://github.com/flatdelta/funding-arb/pull/2) in [flatdelta/funding-arb](https://github.com/flatdelta/funding-arb)
-2. 💪 Opened PR [#2](https://github.com/flatdelta/funding-arb/pull/2) in [flatdelta/funding-arb](https://github.com/flatdelta/funding-arb)
-3. 💪 Opened PR [#65](https://github.com/Celebit-Labs/awesome-hyperliquid/pull/65) in [Celebit-Labs/awesome-hyperliquid](https://github.com/Celebit-Labs/awesome-hyperliquid)
-4. 💪 Opened PR [#31595](https://github.com/ccxt/ccxt/pull/31595) in [ccxt/ccxt](https://github.com/ccxt/ccxt)
-5. 💪 Opened PR [#338](https://github.com/wangzhe3224/awesome-systematic-trading/pull/338) in [wangzhe3224/awesome-systematic-trading](https://github.com/wangzhe3224/awesome-systematic-trading)
+1. 🎉 Merged PR [#1](https://github.com/dima-dmytruk23/ftbridge/pull/1) in [dima-dmytruk23/ftbridge](https://github.com/dima-dmytruk23/ftbridge)
+2. 💪 Opened PR [#1](https://github.com/dima-dmytruk23/ftbridge/pull/1) in [dima-dmytruk23/ftbridge](https://github.com/dima-dmytruk23/ftbridge)
+3. 🎉 Merged PR [#65](https://github.com/Celebit-Labs/awesome-hyperliquid/pull/65) in [Celebit-Labs/awesome-hyperliquid](https://github.com/Celebit-Labs/awesome-hyperliquid)
+4. ❌ Closed PR [#2](https://github.com/flatdelta/funding-arb/pull/2) in [flatdelta/funding-arb](https://github.com/flatdelta/funding-arb)
+5. 💪 Opened PR [#2](https://github.com/flatdelta/funding-arb/pull/2) in [flatdelta/funding-arb](https://github.com/flatdelta/funding-arb)
 <!--END_SECTION:activity-->
 
 ## 🏆 GitHub Trophies

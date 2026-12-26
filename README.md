@@ -15,11 +15,11 @@
 ### :zap: Recent Activity
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [funding-arb 2.2.0](https://github.com/flatdelta/funding-arb/releases/tag/v2.2.0) in [flatdelta/funding-arb](https://github.com/flatdelta/funding-arb)
-2. 🚀 Published release [funding-arb 2.1.0](https://github.com/flatdelta/funding-arb/releases/tag/v2.1.0) in [flatdelta/funding-arb](https://github.com/flatdelta/funding-arb)
-3. 🎉 Merged PR [#1](https://github.com/dima-dmytruk23/ftbridge/pull/1) in [dima-dmytruk23/ftbridge](https://github.com/dima-dmytruk23/ftbridge)
-4. 💪 Opened PR [#1](https://github.com/dima-dmytruk23/ftbridge/pull/1) in [dima-dmytruk23/ftbridge](https://github.com/dima-dmytruk23/ftbridge)
-5. 🎉 Merged PR [#65](https://github.com/Celebit-Labs/awesome-hyperliquid/pull/65) in [Celebit-Labs/awesome-hyperliquid](https://github.com/Celebit-Labs/awesome-hyperliquid)
+1. 🚀 Published release [funding-arb 2.3.0](https://github.com/flatdelta/funding-arb/releases/tag/v2.3.0) in [flatdelta/funding-arb](https://github.com/flatdelta/funding-arb)
+2. 🚀 Published release [funding-arb 2.2.1](https://github.com/flatdelta/funding-arb/releases/tag/v2.2.1) in [flatdelta/funding-arb](https://github.com/flatdelta/funding-arb)
+3. 🚀 Published release [funding-arb 2.2.0](https://github.com/flatdelta/funding-arb/releases/tag/v2.2.0) in [flatdelta/funding-arb](https://github.com/flatdelta/funding-arb)
+4. 🚀 Published release [funding-arb 2.1.0](https://github.com/flatdelta/funding-arb/releases/tag/v2.1.0) in [flatdelta/funding-arb](https://github.com/flatdelta/funding-arb)
+5. 🎉 Merged PR [#1](https://github.com/dima-dmytruk23/ftbridge/pull/1) in [dima-dmytruk23/ftbridge](https://github.com/dima-dmytruk23/ftbridge)
 <!--END_SECTION:activity-->
 
 ## 🏆 GitHub Trophies
